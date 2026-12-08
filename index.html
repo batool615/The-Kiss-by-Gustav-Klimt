@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Kiss</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <canvas id="stage" width="1080" height="1920" tabindex="0"
+      aria-label="Animated ASCII recreation of Klimt's The Kiss. Tap to choose an optional local soundtrack."></canvas>
+    <button id="download" type="button">↓ &nbsp; Download Video</button>
+    <p id="status" role="status"></p>
+  </main>
+  <input id="soundtrack" type="file" accept="audio/*" hidden aria-label="Choose a local soundtrack">
+  <script src="the_kiss.js"></script>
+</body>
+</html>

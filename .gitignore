@@ -1,0 +1,7 @@
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+music-data.js
+.DS_Store
