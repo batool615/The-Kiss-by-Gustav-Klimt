@@ -4,6 +4,10 @@ A cinematic ASCII art recreation of Gustav Klimt’s iconic painting **The Kiss*
 
 ![ASCII recreation of The Kiss](preview.jpg)
 
+## Live demo
+
+[Open the interactive artwork](https://batool615.github.io/The-Kiss-by-Gustav-Klimt/)
+
 ## About the project
 
 The Kiss is a tribute to Klimt’s Golden Period, reimagining the painting's elaborate patterns, golden robes, and flower-filled meadow as a generative ASCII animation. The drawing is built from character cells, traced shapes, seeded textures, and layers of light, rather than displaying a static copy of the painting.
